@@ -1,0 +1,29 @@
+{
+  "name": "globalassist",
+  "version": "1.1.0",
+  "description": "Search, book and request local transfers, drivers, tours and stays in 8 countries with the local GlobalAssist teams.",
+  "author": {
+    "name": "Global Assist LLC",
+    "email": "info@globalassist.com"
+  },
+  "homepage": "https://mcp.globalassist.com/",
+  "repository": "https://github.com/globalassist-com/globalassist-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "airport transfer",
+    "private driver",
+    "excursions",
+    "tours",
+    "Madagascar",
+    "Tanzania",
+    "Kenya",
+    "Philippines",
+    "Indonesia",
+    "Vietnam",
+    "Cambodia",
+    "Mauritius"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}
